@@ -1,0 +1,11 @@
+# Виртуальное окружение
+.venv/
+
+# Кэш Python
+__pycache__/
+
+# Настройки PyCharm
+.idea/
+
+# Системные файлы macOS
+.DS_Store
